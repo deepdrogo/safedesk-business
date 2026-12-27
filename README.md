@@ -154,43 +154,43 @@ Captured from the live [safedesk.business](https://safedesk.business/) and [safe
 
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/business-hero.png" alt="SafeDesk Business — remote access your security team will sign off on"/><br/><sub><b>The promise, stated up front</b> — signed device events, generated agent credentials, an IP restriction switch, non-custodial crypto billing and an immutable audit ledger</sub></td>
+<td colspan="2" align="center"><img src="assets/business-hero.png" alt="SafeDesk Business remote support and device management"/><br/><sub>SafeDesk Business remote support and device management</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/business-platform-1.png" alt="Device fleet and device limit gauge"/><br/><sub><b>Fleet and allowance</b> — searchable inventory with over-limit rows flagged rather than hidden, and an allowance ring that warns at 90 %</sub></td>
+<td colspan="2" align="center"><img src="assets/business-platform-1.png" alt="Device fleet and allowance overview"/><br/><sub>Device fleet and allowance overview</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/business-platform-2.png" alt="Signed webhook, provisioning ETA, balance and ledger, crypto checkout, IP restriction and audit stream"/><br/><sub><b>The platform, tile by tile</b> — signed device webhook, provisioning ETA, balance and immutable ledger, crypto checkout, IP restriction with delegated agents, and the live audit stream</sub></td>
+<td colspan="2" align="center"><img src="assets/business-platform-2.png" alt="Access controls, audit events and notifications"/><br/><sub>Access controls, audit events and notifications</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/business-platform-3.png" alt="Roles and MFA, provisioning queue, notifications and the end-to-end flow"/><br/><sub><b>Roles, queue and the whole loop</b> — least-privilege roles with TOTP for operators, the provisioning queue, real-time notifications, and one signed event updating every view</sub></td>
+<td colspan="2" align="center"><img src="assets/business-platform-3.png" alt="Provisioning, notifications and device updates"/><br/><sub>Provisioning, notifications and device updates</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-how-it-works.png" alt="From sign-up to a managed fleet in four steps"/><br/><sub>Four steps: organization, plan and term, operator-connected source, then day-to-day management</sub></td>
-<td width="50%" align="center"><img src="assets/business-audience.png" alt="Who SafeDesk Business is for"/><br/><sub>IT teams and MSPs, regulated finance, healthcare-style environments and field operations</sub></td>
+<td width="50%" align="center"><img src="assets/business-how-it-works.png" alt="From workspace creation to managing devices"/><br/><sub>From workspace creation to managing devices</sub></td>
+<td width="50%" align="center"><img src="assets/business-audience.png" alt="Teams using remote access with audit records"/><br/><sub>Teams using remote access with audit records</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-roles.png" alt="Roles and permissions matrix"/><br/><sub>Five roles spelled out capability by capability — "view" means read-only</sub></td>
-<td width="50%" align="center"><img src="assets/business-security.png" alt="Security posture"/><br/><sub>Hardened by default: session hardening, Argon2, operator MFA, rate limits, edge-only exposure, secrets at rest, immutable audit, tested backups</sub></td>
+<td width="50%" align="center"><img src="assets/business-roles.png" alt="Workspace role and permission comparison"/><br/><sub>Workspace role and permission comparison</sub></td>
+<td width="50%" align="center"><img src="assets/business-security.png" alt="SafeDesk Business security controls"/><br/><sub>SafeDesk Business security controls</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-pricing.png" alt="Plans priced per device allowance, 12-month term selected"/><br/><sub>Three plans priced per device allowance — shown here on the 12-month term with the maximum 10 % discount</sub></td>
-<td width="50%" align="center"><img src="assets/business-pricing-page.png" alt="Full pricing page on the standard one-month term"/><br/><sub>The full pricing page on the standard one-month term, with what every plan includes</sub></td>
+<td width="50%" align="center"><img src="assets/business-pricing.png" alt="Device allowance and usage gauge"/><br/><sub>Device allowance and usage gauge</sub></td>
+<td width="50%" align="center"><img src="assets/business-pricing-page.png" alt="How device events reach the dashboard and audit log"/><br/><sub>How device events reach the dashboard and audit log</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-sign-in.png" alt="Sign in to a SafeDesk workspace"/><br/><sub>Sign-in — 12-character minimum, Argon2 at rest</sub></td>
-<td width="50%" align="center"><img src="assets/business-create-account.png" alt="Create a SafeDesk workspace"/><br/><sub>Workspace creation — organization name, slug and an explicit policy agreement</sub></td>
+<td width="50%" align="center"><img src="assets/business-sign-in.png" alt="SafeDesk download verification guide"/><br/><sub>SafeDesk download verification guide</sub></td>
+<td width="50%" align="center"><img src="assets/business-create-account.png" alt="Workspace administration and member roles"/><br/><sub>Workspace administration and member roles</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/business-docs.png" alt="SafeDesk documentation index"/><br/><sub><b>Eleven operator-grade guides</b> — getting started, downloads, organization administration, agents, IP restrictions, devices and limits, the device webhook, billing, the DrogoPay lifecycle, the developer API and security</sub></td>
+<td colspan="2" align="center"><img src="assets/business-docs.png" alt="SafeDesk documentation and setup guides"/><br/><sub>SafeDesk documentation and setup guides</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-webhook-guide.png" alt="Device webhook integration guide"/><br/><sub>The webhook guide an integrating engineer actually needs: endpoint, headers, exact signing input and tolerances</sub></td>
-<td width="50%" align="center"><img src="assets/business-ip-restrictions.png" alt="IP restrictions guide"/><br/><sub>IP restrictions, including how the master switch refuses to lock you out</sub></td>
+<td width="50%" align="center"><img src="assets/business-webhook-guide.png" alt="Device integration documentation"/><br/><sub>Device integration documentation</sub></td>
+<td width="50%" align="center"><img src="assets/business-ip-restrictions.png" alt="Workspace network restrictions guide"/><br/><sub>Workspace network restrictions guide</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/business-getting-started.png" alt="Getting started guide"/><br/><sub>Getting started, written per role rather than as one generic tour</sub></td>
-<td width="50%" align="center"><img src="assets/business-faq.png" alt="Business FAQ"/><br/><sub>The questions security teams actually ask, answered on the page</sub></td>
+<td width="50%" align="center"><img src="assets/business-getting-started.png" alt="Getting started with SafeDesk Business"/><br/><sub>Getting started with SafeDesk Business</sub></td>
+<td width="50%" align="center"><img src="assets/business-faq.png" alt="Common SafeDesk Business questions"/><br/><sub>Common SafeDesk Business questions</sub></td>
 </tr>
 </table>
 
@@ -198,22 +198,22 @@ Captured from the live [safedesk.business](https://safedesk.business/) and [safe
 
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/client-hero.png" alt="Get help on your computer — safely"/><br/><sub><b>One sentence, no jargon</b> — a technician you trust connects only when you allow it, you see every action, and you can disconnect at any moment</sub></td>
+<td colspan="2" align="center"><img src="assets/client-hero.png" alt="A SafeDesk connection request with Accept and Decline controls"/><br/><sub>A SafeDesk connection request with Accept and Decline controls</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/client-how-it-works.png" alt="Three steps the customer controls"/><br/><sub>Three steps, each one the customer's decision</sub></td>
-<td width="50%" align="center"><img src="assets/client-downloads.png" alt="Downloads section"/><br/><sub>Downloads with published SHA-256 checksums — and an honest empty state while installers are being prepared</sub></td>
+<td width="50%" align="center"><img src="assets/client-how-it-works.png" alt="Three steps for receiving support with consent"/><br/><sub>Three steps for receiving support with consent</sub></td>
+<td width="50%" align="center"><img src="assets/client-downloads.png" alt="SafeDesk downloads and company codes"/><br/><sub>SafeDesk downloads and company codes</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/client-safety.png" alt="Safety tips before accepting a session"/><br/><sub><b>Anti-scam guidance built into the product</b> — never accept a surprise request, never read out a code from an unexpected call</sub></td>
-<td width="50%" align="center"><img src="assets/client-faq.png" alt="Client FAQ"/><br/><sub>Can the technician see my files? How do I end a session? Why does macOS ask for permissions?</sub></td>
+<td width="50%" align="center"><img src="assets/client-safety.png" alt="Safety checks before accepting remote support"/><br/><sub>Safety checks before accepting remote support</sub></td>
+<td width="50%" align="center"><img src="assets/client-faq.png" alt="Common questions before a support session"/><br/><sub>Common questions before a support session</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/client-downloads-page.png" alt="Download page with company code and per-platform install steps"/><br/><sub><b>The download page</b> — a company code swaps the public builds for your branded installers, with per-platform install steps and the permissions each OS will ask for</sub></td>
+<td colspan="2" align="center"><img src="assets/client-downloads-page.png" alt="Installation and permissions on Windows, macOS and Android"/><br/><sub>Installation and permissions on Windows, macOS and Android</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/client-mobile-hero.png" width="300" alt="SafeDesk on a phone"/><br/><sub>The client site on a phone</sub></td>
-<td width="50%" align="center"><img src="assets/client-mobile-how.png" width="300" alt="Three steps on a phone"/><br/><sub>Three steps on a phone</sub></td>
+<td width="50%" align="center"><img src="assets/client-mobile-hero.png" width="300" alt="SafeDesk support on a phone"/><br/><sub>SafeDesk support on a phone</sub></td>
+<td width="50%" align="center"><img src="assets/client-mobile-how.png" width="300" alt="Support session steps on a phone"/><br/><sub>Support session steps on a phone</sub></td>
 </tr>
 </table>
 
@@ -568,7 +568,7 @@ A live walkthrough of the control plane, a signed device event arriving in real 
   <a href="https://safedesk.org/"><img src="https://img.shields.io/badge/safedesk.org-0A4FD6?style=flat-square&logo=googlechrome&logoColor=white" alt="safedesk.org"/></a>
   <a href="mailto:support@safedesk.business"><img src="https://img.shields.io/badge/support%40safedesk.business-6B7A99?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a></sub>
   <br/><br/>
   <sub>© 2026 SafeDesk Corporation. All rights reserved. Provided strictly for lawful, authorised use.<br/>Each customer is solely responsible for how they use the software.</sub>
 </div>

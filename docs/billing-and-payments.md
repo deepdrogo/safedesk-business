@@ -4,7 +4,7 @@
 
 SafeDesk separates commercial **orders**, provider **payments**, **subscriptions**, **balances** and immutable **ledger** entries. The rule that ties them together is short: **a browser redirect or a checkout page is never proof of payment.**
 
-<img src="../assets/business-pricing-page.png" width="100%" alt="The SafeDesk pricing page"/>
+<img src="../assets/business-pricing.png" width="100%" alt="Device allowance and usage gauge"/>
 
 ## Plans
 
