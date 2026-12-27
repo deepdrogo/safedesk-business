@@ -10,16 +10,16 @@
 
 ### Remote access your security team will sign off on.
 
-<img src="https://img.shields.io/badge/Category-Remote%20access-0A6CFF?style=for-the-badge&labelColor=0B1F4D" alt="Category: Remote access"/>
-<img src="https://img.shields.io/badge/Status-Live-ffffff?style=for-the-badge&labelColor=0B1F4D" alt="Status: Live"/>
-<img src="https://img.shields.io/badge/Source-Private-6B7A99?style=for-the-badge&labelColor=0B1F4D" alt="Source: Private"/>
+<img src="assets/badges/link-category-remote-access.svg" alt="Category: Remote access"/>
+<img src="assets/badges/link-status-live.svg" alt="Status: Live"/>
+<img src="assets/badges/link-source-private.svg" alt="Source: Private"/>
 
-<a href="https://safedesk.business/"><img src="https://img.shields.io/badge/Business-safedesk.business-0A4FD6?style=for-the-badge&labelColor=0B1F4D&logo=googlechrome&logoColor=white" alt="safedesk.business"/></a>
-<a href="https://safedesk.org/"><img src="https://img.shields.io/badge/Clients-safedesk.org-0A4FD6?style=for-the-badge&labelColor=0B1F4D&logo=googlechrome&logoColor=white" alt="safedesk.org"/></a>
+<a href="https://safedesk.business/"><img src="assets/badges/link-business-safedesk-business.svg" alt="safedesk.business"/></a>
+<a href="https://safedesk.org/"><img src="assets/badges/link-clients-safedesk-org.svg" alt="safedesk.org"/></a>
 
 <br/>
 
-<a href="https://safedesk.business/register"><img src="https://img.shields.io/badge/%F0%9F%8F%A2%20%20Create%20your%20organization-0A6CFF?style=for-the-badge" alt="Create your organization"/></a> <a href="https://safedesk.business/docs"><img src="https://img.shields.io/badge/%F0%9F%93%98%20%20Documentation%20%E2%80%94%2011%20guides-ffffff?style=for-the-badge" alt="Documentation"/></a> <a href="https://safedesk.org/downloads"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20Get%20help%20on%20your%20computer-0B1F4D?style=for-the-badge" alt="Downloads"/></a>
+<a href="https://safedesk.business/register"><img src="assets/badges/link-create-your-organization.svg" alt="Create your organization"/></a> <a href="https://safedesk.business/docs"><img src="assets/badges/link-documentation-11-guides.svg" alt="Documentation"/></a> <a href="https://safedesk.org/downloads"><img src="assets/badges/link-get-help-on-your-computer.svg" alt="Downloads"/></a>
 
 <br/>
 
@@ -525,8 +525,8 @@ More in [docs/client-experience.md](docs/client-experience.md).
 **See SafeDesk running before you pay a cent.**<br/>
 A live walkthrough of the control plane, a signed device event arriving in real time, and the client experience end to end.
 
-<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-0A6CFF?style=for-the-badge&logo=telegram&logoColor=white" alt="Request a demonstration"/></a>
-<a href="https://safedesk.business/register"><img src="https://img.shields.io/badge/Or%20create%20your%20organization-0B1F4D?style=for-the-badge" alt="Create your organization"/></a>
+<a href="https://t.me/drogoz"><img src="assets/badges/link-request-a-free-demonstration-on-telegram.svg" alt="Request a demonstration"/></a>
+<a href="https://safedesk.business/register"><img src="assets/badges/link-or-create-your-organization.svg" alt="Create your organization"/></a>
 
 <sub>Trial terms are granted by SafeDesk operations, not requested self-service. Ask in the support chat or on Telegram.</sub>
 
@@ -563,10 +563,10 @@ A live walkthrough of the control plane, a signed device event arriving in real 
   <br/><br/>
   <sub>Built and maintained by <a href="https://drogoz.network">Drogoz</a></sub>
   <br/><br/>
-  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20profile-0B1F4D?style=flat-square" alt="Profile"/></a>
-  <a href="https://safedesk.business/"><img src="https://img.shields.io/badge/safedesk.business-0A6CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="safedesk.business"/></a>
-  <a href="https://safedesk.org/"><img src="https://img.shields.io/badge/safedesk.org-0A4FD6?style=flat-square&logo=googlechrome&logoColor=white" alt="safedesk.org"/></a>
-  <a href="mailto:support@safedesk.business"><img src="https://img.shields.io/badge/support%40safedesk.business-6B7A99?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/deepdrogo/deepdrogo"><img src="assets/badges/back-to-the-profile.svg" alt="Profile"/></a>
+  <a href="https://safedesk.business/"><img src="assets/badges/safedesk-business.svg" alt="safedesk.business"/></a>
+  <a href="https://safedesk.org/"><img src="assets/badges/safedesk-org.svg" alt="safedesk.org"/></a>
+  <a href="mailto:support@safedesk.business"><img src="assets/badges/support-safedesk-business.svg" alt="Email"/></a>
   <br/><br/>
   <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a></sub>
   <br/><br/>
